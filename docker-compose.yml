@@ -1,0 +1,25 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: myshop-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: myshop
+      MYSQL_USER: myshop
+      MYSQL_PASSWORD: myshop123
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./docker/mysql/my.cnf:/etc/mysql/conf.d/my.cnf:ro
+      # These two files run automatically the FIRST time the database is created
+      - ./backend/database/schema.sql:/docker-entrypoint-initdb.d/1-schema.sql:ro
+      - ./backend/database/seed.sql:/docker-entrypoint-initdb.d/2-seed.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-umyshop", "-pmyshop123"]
+      interval: 5s
+      retries: 20
+
+volumes:
+  mysql_data:

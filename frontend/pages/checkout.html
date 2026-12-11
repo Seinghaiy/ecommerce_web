@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | MyShop</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/footer.css">
+  <link rel="stylesheet" href="../css/cart.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="container">
+    <h1>Checkout</h1>
+    <div id="checkout">
+      <div class="checkout-grid">
+        <form id="checkout-form">
+      <label for="fullname">Full name</label>
+      <input id="fullname" type="text" required >
+      <label for="phone">Phone</label>
+      <input id="phone" type="tel" required >
+      <label for="address">Address</label>
+      <input id="address" type="text" required >
+      <label for="city">City</label>
+      <input id="city" type="text" required >
+          <label for="payment">Payment method</label>
+          <select id="payment"><option>Cash on delivery</option><option>Bank transfer</option></select>
+          <button class="btn" type="submit">Place order</button>
+        </form>
+        <div class="summary"><div id="order-summary"></div></div>
+      </div>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="../js/storage.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/navbar.js"></script>
+  <script src="../js/checkout.js"></script>
+</body>
+</html>

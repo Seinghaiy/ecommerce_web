@@ -1,0 +1,17 @@
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:20px; }
+.card { border:1px solid var(--border); border-radius:12px; padding:12px; display:flex; flex-direction:column; }
+.card a { text-decoration:none; color:inherit; }
+.card img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:8px; }
+.card h3 { font-size:1.05rem; margin-top:10px; }
+.meta { color:var(--gray); font-size:.9rem; }
+.card-bottom { display:flex; justify-content:space-between; align-items:center; margin-top:auto; padding-top:10px; }
+.card-bottom .btn { padding:7px 12px; font-size:.9rem; }
+.categories { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+.category { text-align:center; text-decoration:none; color:var(--dark); font-weight:600; }
+.category img { width:100%; aspect-ratio:3/2; object-fit:cover; border-radius:12px; }
+.filters { display:grid; grid-template-columns:2fr 1fr 1fr; gap:12px; margin-bottom:20px; }
+.detail { display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:28px; }
+.detail img { width:100%; border-radius:16px; }
+.detail h1 { margin-top:4px; }
+.detail input { width:100px; display:block; margin-bottom:16px; }
+.price { font-size:1.6rem; font-weight:800; margin-bottom:10px; }
